@@ -1,0 +1,4 @@
+case_id,correct,escalation_required,escalated
+A,1,0,0
+B,0,1,0
+C,1,1,1
